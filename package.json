@@ -1,0 +1,41 @@
+{
+  "name": "opencode-vitals",
+  "version": "0.2.0",
+  "description": "Self-state gauge for OpenCode v2: the agent sees how full its context window is and how much time has passed",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "config.js",
+    "metrics.js",
+    "snapshot.js",
+    "render.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "context-window",
+    "tokens",
+    "agent",
+    "self-awareness"
+  ],
+  "license": "MIT",
+  "author": "iDemetr",
+  "opencode": {
+    "minVersion": "2.2.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iDemetr/opencode-vitals.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iDemetr/opencode-vitals/issues"
+  },
+  "homepage": "https://github.com/iDemetr/opencode-vitals#readme"
+}
